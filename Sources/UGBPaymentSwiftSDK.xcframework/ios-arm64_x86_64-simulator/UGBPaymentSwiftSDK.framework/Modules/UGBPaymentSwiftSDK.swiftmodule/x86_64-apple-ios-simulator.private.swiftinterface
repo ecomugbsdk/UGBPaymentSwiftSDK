@@ -58,6 +58,7 @@ public class UGBPaymentSDK {
   public func setTextSettings(customTexts: UGBPaymentSwiftSDK.TextSettings)
   public var paymentCompletion: ((UGBPaymentSwiftSDK.ResultData) -> Swift.Void)?
   public func paymentInit(from parentViewController: UIKit.UIViewController, paymentDataString: Swift.String, apiKey: Swift.String)
+  public func paymentCrossboardInit(from parentViewController: UIKit.UIViewController, paymentDataString: Swift.String, apiKey: Swift.String)
   @objc deinit
 }
 public class ApplePayConfig {
@@ -108,7 +109,9 @@ public class PaymentDetails {
   public func setApiKey(apiKey: Swift.String)
   public func setWorkState(work: Swift.String)
   public func setNavController(navController: UIKit.UINavigationController)
-  public func setCardData(cardNumber: Swift.String, cardExpiryMonth: Swift.String, cardExpiryYear: Swift.String, cardCVV: Swift.String)
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func setCardData(cardNumber: Swift.String, cardExpiryMonth: Swift.String, cardExpiryYear: Swift.String, cardCVV: Swift.String, receiverCardNumber: Swift.String? = nil)
+  #endif
   public func setStep(step: Swift.String)
   #if compiler(>=5.3) && $NonescapableTypes
   public func backPost(withCompletion: @escaping ((any Swift.Error)?) -> Swift.Void)
@@ -117,7 +120,7 @@ public class PaymentDetails {
   public func messagePollingValidate(withCompletion completion: @escaping ((any Swift.Error)?) -> Swift.Void)
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
-  public func messagePollingValidateApay(withCompletion completion: @escaping ((any Swift.Error)?) -> Swift.Void, token: Swift.String)
+  public func messagePollingValidateApay(withCompletion completion: @escaping ((any Swift.Error)?) -> Swift.Void, token: Swift.String, receiverCardNumber: Swift.String? = nil)
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
   public func initPolling(withCompletion completion: @escaping (Foundation.Data?, Foundation.URLResponse?, (any Swift.Error)?, [Swift.String : Any]?) -> Swift.Void)
@@ -152,6 +155,7 @@ public class ColorSettings {
   public var summaryBackgroundColor: UIKit.UIColor?
   public var summaryTextColor: UIKit.UIColor?
   public var summarySeparatorColor: UIKit.UIColor?
+  public var summaryNoteTextColor: UIKit.UIColor?
   public var requisitesButtonTextColor: UIKit.UIColor?
   public var requisitesButtonBorderColor: UIKit.UIColor?
   public var requisitesBackgroundColor: UIKit.UIColor?
@@ -215,14 +219,18 @@ public class TextSettings {
   public var sumLabelTextString: Swift.String
   public var commissionLabelTextString: Swift.String
   public var totalLabelTextString: Swift.String
+  public var summaryNoteTextString: Swift.String
+  public var receiverPlaceholderString: Swift.String
   public var cardNumberPlaceholderString: Swift.String
   public var expiryDatePlaceholderString: Swift.String
   public var cvvPlaceholderString: Swift.String
+  public var receiverLabelString: Swift.String
   public var cardNumberLabelString: Swift.String
   public var expiryDateLabelString: Swift.String
   public var cvvLabelString: Swift.String
   public var toolbarDoneButtonString: Swift.String
   public var emptyFieldErrorString: Swift.String
+  public var invalidReceiverErrorString: Swift.String
   public var invalidCardNumberErrorString: Swift.String
   public var invalidExpiryDateErrorString: Swift.String
   public var invalidCvvErrorString: Swift.String
