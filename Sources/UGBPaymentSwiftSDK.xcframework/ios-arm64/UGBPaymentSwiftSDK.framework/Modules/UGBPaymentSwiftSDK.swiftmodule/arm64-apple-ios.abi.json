@@ -22873,6 +22873,96 @@
           },
           {
             "kind": "Var",
+            "name": "navigationCrossboardButtonString",
+            "printedName": "navigationCrossboardButtonString",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:18UGBPaymentSwiftSDK12TextSettingsC32navigationCrossboardButtonStringSSvp",
+            "mangledName": "$s18UGBPaymentSwiftSDK12TextSettingsC32navigationCrossboardButtonStringSSvp",
+            "moduleName": "UGBPaymentSwiftSDK",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18UGBPaymentSwiftSDK12TextSettingsC32navigationCrossboardButtonStringSSvg",
+                "mangledName": "$s18UGBPaymentSwiftSDK12TextSettingsC32navigationCrossboardButtonStringSSvg",
+                "moduleName": "UGBPaymentSwiftSDK",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18UGBPaymentSwiftSDK12TextSettingsC32navigationCrossboardButtonStringSSvs",
+                "mangledName": "$s18UGBPaymentSwiftSDK12TextSettingsC32navigationCrossboardButtonStringSSvs",
+                "moduleName": "UGBPaymentSwiftSDK",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18UGBPaymentSwiftSDK12TextSettingsC32navigationCrossboardButtonStringSSvM",
+                "mangledName": "$s18UGBPaymentSwiftSDK12TextSettingsC32navigationCrossboardButtonStringSSvM",
+                "moduleName": "UGBPaymentSwiftSDK",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "successEmojiString",
             "printedName": "successEmojiString",
             "children": [
@@ -61465,56 +61555,63 @@
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/DataTypes\/TextSettings.swift",
       "kind": "StringLiteral",
-      "offset": 2043,
+      "offset": 2008,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/DataTypes\/TextSettings.swift",
       "kind": "StringLiteral",
-      "offset": 2092,
+      "offset": 2104,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/DataTypes\/TextSettings.swift",
       "kind": "StringLiteral",
-      "offset": 2138,
+      "offset": 2153,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/DataTypes\/TextSettings.swift",
       "kind": "StringLiteral",
-      "offset": 2192,
+      "offset": 2199,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/DataTypes\/TextSettings.swift",
       "kind": "StringLiteral",
-      "offset": 2284,
+      "offset": 2253,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/DataTypes\/TextSettings.swift",
       "kind": "StringLiteral",
-      "offset": 2331,
+      "offset": 2345,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/DataTypes\/TextSettings.swift",
       "kind": "StringLiteral",
-      "offset": 2375,
+      "offset": 2392,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/DataTypes\/TextSettings.swift",
       "kind": "StringLiteral",
-      "offset": 2426,
+      "offset": 2436,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/DataTypes\/TextSettings.swift",
+      "kind": "StringLiteral",
+      "offset": 2487,
       "length": 2,
       "value": "\"\""
     },
@@ -62165,7 +62262,7 @@
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/CrossboardViewController\/CrossboardViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 9488,
+      "offset": 9562,
       "length": 4,
       "value": "true"
     },

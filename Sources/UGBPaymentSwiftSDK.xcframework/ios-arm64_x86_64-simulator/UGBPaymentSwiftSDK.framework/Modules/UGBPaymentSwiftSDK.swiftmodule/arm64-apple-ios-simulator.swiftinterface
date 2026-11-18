@@ -240,6 +240,7 @@ public class TextSettings {
   public var alertTextString: Swift.String
   public var alertEmojiString: Swift.String
   public var navigationButtonString: Swift.String
+  public var navigationCrossboardButtonString: Swift.String
   public var successEmojiString: Swift.String
   public var successMessageString: Swift.String
   public var successHintString: Swift.String
