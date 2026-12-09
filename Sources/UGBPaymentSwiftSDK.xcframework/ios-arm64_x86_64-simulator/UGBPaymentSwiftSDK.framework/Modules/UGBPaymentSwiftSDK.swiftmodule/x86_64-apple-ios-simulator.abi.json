@@ -6074,8 +6074,7 @@
             "declAttributes": [
               "HasInitialValue",
               "HasStorage",
-              "AccessControl",
-              "RawDocComment"
+              "AccessControl"
             ],
             "isLet": true,
             "hasStorage": true,
@@ -61512,9 +61511,9 @@
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/DataTypes\/URLS.swift",
       "kind": "StringLiteral",
-      "offset": 230,
-      "length": 29,
-      "value": "\"https:\/\/ecom.ukrgasbank.com\""
+      "offset": 154,
+      "length": 39,
+      "value": "\"https:\/\/sdk-backend.cp.ukrgasbank.com\""
     },
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/MyViewController\/MyViewController.swift",
