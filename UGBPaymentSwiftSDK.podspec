@@ -1,7 +1,7 @@
 Pod::Spec.new do |spec|
 
   spec.name         = "UGBPaymentSwiftSDK"
-  spec.version      = "2.0.4"
+  spec.version      = "2.0.5"
 
   spec.summary      = "UGBPaymentSwiftSDK create for payments in app IOS."
   spec.description  = "UGBPaymentSwiftSDK see on https://github.com/ecomugbsdk/UGBPaymentSwiftSDK.git."
@@ -16,5 +16,7 @@ Pod::Spec.new do |spec|
   spec.source       = { :git => "https://github.com/ecomugbsdk/UGBPaymentSwiftSDK.git", :tag => "#{spec.version}" }
 
   spec.vendored_frameworks = 'Sources/*.xcframework'
+  spec.source_files = 'Sources/Telemetry/**/*.{h,m}'
+  spec.public_header_files = 'Sources/Telemetry/include/*.h'
 
 end

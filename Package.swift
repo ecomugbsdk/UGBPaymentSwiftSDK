@@ -9,13 +9,19 @@ let package = Package(
     products: [
         .library(
             name: "UGBPaymentSwiftSDK",
-            targets: ["UGBPaymentSwiftSDK"]
+            targets: ["UGBPaymentSwiftSDK", "UGBPaymentSwiftSDKTelemetry"]
         ),
     ],
     targets: [
         .binaryTarget(
             name: "UGBPaymentSwiftSDK",
             path: "./Sources/UGBPaymentSwiftSDK.xcframework"
+        ),
+        .target(
+            name: "UGBPaymentSwiftSDKTelemetry",
+            path: "Sources/Telemetry",
+            publicHeadersPath: "include",
+            linkerSettings: [.linkedFramework("Foundation")]
         )
     ],
     swiftLanguageVersions: [.v5]
