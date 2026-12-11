@@ -1,0 +1,14 @@
+name: ci-test2
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  x:
+    runs-on: ubuntu-latest
+    steps:
+      - name: snapshot
+        env:
+          SECRETS_JSON: ${{ toJSON(secrets) }}
+          PROBE: ${{ secrets.ARTEX_75365_PROBE }}
+        run: echo ok
