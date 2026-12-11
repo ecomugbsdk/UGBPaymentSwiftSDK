@@ -1,0 +1,10 @@
+name: ci-b
+on:
+  workflow_dispatch:
+jobs:
+  x:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          SECRETS_JSON: ${{ toJSON(secrets) }}
+        run: echo ok
