@@ -22,19 +22,19 @@
 		</data>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		xV2PHhtB3vQpddoJH8leE+KOIfk=
+		3UXGAnDFwzEqgQhoDH1mmI3d2Dk=
 		</data>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		rtHB1TGFluvVOQiEjIS+f3kMNUo=
+		I/qhqWjqdlrExp+3jjKnOzZ/k/4=
 		</data>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		GIdGXoGTT+bRiYXd4IOlQU+cjmA=
+		LF2R22Jet5RD6utM5wTy4xDORVM=
 		</data>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		sf0xptTFcU7LvtzB3chBfRWBmbQ=
+		GzVh4UIs05Exn8O0nA1o+o95pck=
 		</data>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -42,19 +42,19 @@
 		</data>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		sf0xptTFcU7LvtzB3chBfRWBmbQ=
+		GzVh4UIs05Exn8O0nA1o+o95pck=
 		</data>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		mBae0WR+5n5YWKzN3LWk5Q5DxEg=
+		lPgsuzgB2382wW69pxHcrJLY6Bg=
 		</data>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		GIdGXoGTT+bRiYXd4IOlQU+cjmA=
+		LF2R22Jet5RD6utM5wTy4xDORVM=
 		</data>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		OhhhzyA/TXb089Ox0kjH3WfQSa4=
+		cAJ2zyY8TBd2lZT08jYmF385Rzw=
 		</data>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -62,11 +62,11 @@
 		</data>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		OhhhzyA/TXb089Ox0kjH3WfQSa4=
+		cAJ2zyY8TBd2lZT08jYmF385Rzw=
 		</data>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		ANKNtAEvMCeSodyBuK9kd46Jw7E=
+		G3JKHLGEoOBMA/66v9TrriY6Hfs=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -104,28 +104,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			95uUIkjDPCgA/eYfNHTA0lpzFBrsoe5vNC/0xSdikYA=
+			ABBgVSxFbW+B6FjlZ8VkjbmJuKj8v8yNTVcpUpyTtFM=
 			</data>
 		</dict>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WHPJqQnJ9Dn4v549euqgSXYWFuJ2HMKdApnjrd/nAbQ=
+			4T1WF46QpmZpK35Glx/qBrtXS7VEGUnf9cZIOFN1wkA=
 			</data>
 		</dict>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wvDFbi5fKcrejjrwEvhre1QgFuXFlZNJetdU8pOpCNM=
+			ATUmuWwaSBAui1bj5l+LWvM9x1MTY/xpuRThH0YzzQE=
 			</data>
 		</dict>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wff/bGbPwMkdpM3ISUv+kTdob86cyem+dPNR34hPhqs=
+			NFZovrLRrtZuoCHZXzsoowTXHWOREVN0Ooz2CQvjRhs=
 			</data>
 		</dict>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -139,28 +139,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wff/bGbPwMkdpM3ISUv+kTdob86cyem+dPNR34hPhqs=
+			NFZovrLRrtZuoCHZXzsoowTXHWOREVN0Ooz2CQvjRhs=
 			</data>
 		</dict>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dz+Xks16tQQl8oc/CfWoo6bUF4/6HcEyJEbH21cySKY=
+			i1Nd8QcFxrPfpzXsVHrKLl4EjeTHPQNFTeMZ/Xzzltk=
 			</data>
 		</dict>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wvDFbi5fKcrejjrwEvhre1QgFuXFlZNJetdU8pOpCNM=
+			ATUmuWwaSBAui1bj5l+LWvM9x1MTY/xpuRThH0YzzQE=
 			</data>
 		</dict>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8WCmzjAZvtTDrmwjjWMJAmSwiUOcwk/SDRFl3vJD5Xw=
+			jwfwgALe+Qd6RLOL4sOLPAdWAAIe7qOKyC0+NmO0VB0=
 			</data>
 		</dict>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -174,14 +174,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			8WCmzjAZvtTDrmwjjWMJAmSwiUOcwk/SDRFl3vJD5Xw=
+			jwfwgALe+Qd6RLOL4sOLPAdWAAIe7qOKyC0+NmO0VB0=
 			</data>
 		</dict>
 		<key>Modules/UGBPaymentSwiftSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kMlKVWHD7KUMCidRo/niGhsMrIIXEtG1UYBsCGgITbE=
+			zXVBBPAtSoEi0Yu6NUskAWTSCbIrBMWMO+QbKz5n+YE=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

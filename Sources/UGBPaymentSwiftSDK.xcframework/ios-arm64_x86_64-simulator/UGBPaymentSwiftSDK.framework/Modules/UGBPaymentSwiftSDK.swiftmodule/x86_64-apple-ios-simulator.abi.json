@@ -4236,8 +4236,8 @@
         "children": [
           {
             "kind": "Var",
-            "name": "defaultRequestTimeout",
-            "printedName": "defaultRequestTimeout",
+            "name": "pollingTimeout",
+            "printedName": "pollingTimeout",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -4247,8 +4247,8 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:18UGBPaymentSwiftSDK14NetworkManagerC21defaultRequestTimeoutSdvpZ",
-            "mangledName": "$s18UGBPaymentSwiftSDK14NetworkManagerC21defaultRequestTimeoutSdvpZ",
+            "usr": "s:18UGBPaymentSwiftSDK14NetworkManagerC14pollingTimeoutSdvpZ",
+            "mangledName": "$s18UGBPaymentSwiftSDK14NetworkManagerC14pollingTimeoutSdvpZ",
             "moduleName": "UGBPaymentSwiftSDK",
             "static": true,
             "declAttributes": [
@@ -4272,8 +4272,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:18UGBPaymentSwiftSDK14NetworkManagerC21defaultRequestTimeoutSdvgZ",
-                "mangledName": "$s18UGBPaymentSwiftSDK14NetworkManagerC21defaultRequestTimeoutSdvgZ",
+                "usr": "s:18UGBPaymentSwiftSDK14NetworkManagerC14pollingTimeoutSdvgZ",
+                "mangledName": "$s18UGBPaymentSwiftSDK14NetworkManagerC14pollingTimeoutSdvgZ",
                 "moduleName": "UGBPaymentSwiftSDK",
                 "static": true,
                 "implicit": true,
@@ -4287,8 +4287,8 @@
           },
           {
             "kind": "Var",
-            "name": "resourceTimeout",
-            "printedName": "resourceTimeout",
+            "name": "requestTimeout",
+            "printedName": "requestTimeout",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -4298,8 +4298,8 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:18UGBPaymentSwiftSDK14NetworkManagerC15resourceTimeoutSdvpZ",
-            "mangledName": "$s18UGBPaymentSwiftSDK14NetworkManagerC15resourceTimeoutSdvpZ",
+            "usr": "s:18UGBPaymentSwiftSDK14NetworkManagerC14requestTimeoutSdvpZ",
+            "mangledName": "$s18UGBPaymentSwiftSDK14NetworkManagerC14requestTimeoutSdvpZ",
             "moduleName": "UGBPaymentSwiftSDK",
             "static": true,
             "declAttributes": [
@@ -4323,8 +4323,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:18UGBPaymentSwiftSDK14NetworkManagerC15resourceTimeoutSdvgZ",
-                "mangledName": "$s18UGBPaymentSwiftSDK14NetworkManagerC15resourceTimeoutSdvgZ",
+                "usr": "s:18UGBPaymentSwiftSDK14NetworkManagerC14requestTimeoutSdvgZ",
+                "mangledName": "$s18UGBPaymentSwiftSDK14NetworkManagerC14requestTimeoutSdvgZ",
                 "moduleName": "UGBPaymentSwiftSDK",
                 "static": true,
                 "implicit": true,
@@ -7609,6 +7609,38 @@
             "moduleName": "UGBPaymentSwiftSDK",
             "overriding": true,
             "objc_name": "viewWillDisappear:",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "viewDidDisappear",
+            "printedName": "viewDidDisappear(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@UGBPaymentSwiftSDK@objc(cs)MyViewController(im)viewDidDisappear:",
+            "mangledName": "$s18UGBPaymentSwiftSDK16MyViewControllerC16viewDidDisappearyySbF",
+            "moduleName": "UGBPaymentSwiftSDK",
+            "overriding": true,
+            "objc_name": "viewDidDisappear:",
             "declAttributes": [
               "Final",
               "ObjC",
@@ -23182,6 +23214,96 @@
           },
           {
             "kind": "Var",
+            "name": "crossboardNavigationButtonString",
+            "printedName": "crossboardNavigationButtonString",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:18UGBPaymentSwiftSDK12TextSettingsC32crossboardNavigationButtonStringSSvp",
+            "mangledName": "$s18UGBPaymentSwiftSDK12TextSettingsC32crossboardNavigationButtonStringSSvp",
+            "moduleName": "UGBPaymentSwiftSDK",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18UGBPaymentSwiftSDK12TextSettingsC32crossboardNavigationButtonStringSSvg",
+                "mangledName": "$s18UGBPaymentSwiftSDK12TextSettingsC32crossboardNavigationButtonStringSSvg",
+                "moduleName": "UGBPaymentSwiftSDK",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18UGBPaymentSwiftSDK12TextSettingsC32crossboardNavigationButtonStringSSvs",
+                "mangledName": "$s18UGBPaymentSwiftSDK12TextSettingsC32crossboardNavigationButtonStringSSvs",
+                "moduleName": "UGBPaymentSwiftSDK",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18UGBPaymentSwiftSDK12TextSettingsC32crossboardNavigationButtonStringSSvM",
+                "mangledName": "$s18UGBPaymentSwiftSDK12TextSettingsC32crossboardNavigationButtonStringSSvM",
+                "moduleName": "UGBPaymentSwiftSDK",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "successEmojiString",
             "printedName": "successEmojiString",
             "children": [
@@ -24416,6 +24538,120 @@
           },
           {
             "kind": "Var",
+            "name": "errorType",
+            "printedName": "errorType",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:18UGBPaymentSwiftSDK10ResultDataC9errorTypeSSSgvp",
+            "mangledName": "$s18UGBPaymentSwiftSDK10ResultDataC9errorTypeSSSgvp",
+            "moduleName": "UGBPaymentSwiftSDK",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18UGBPaymentSwiftSDK10ResultDataC9errorTypeSSSgvg",
+                "mangledName": "$s18UGBPaymentSwiftSDK10ResultDataC9errorTypeSSSgvg",
+                "moduleName": "UGBPaymentSwiftSDK",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18UGBPaymentSwiftSDK10ResultDataC9errorTypeSSSgvs",
+                "mangledName": "$s18UGBPaymentSwiftSDK10ResultDataC9errorTypeSSSgvs",
+                "moduleName": "UGBPaymentSwiftSDK",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:18UGBPaymentSwiftSDK10ResultDataC9errorTypeSSSgvM",
+                "mangledName": "$s18UGBPaymentSwiftSDK10ResultDataC9errorTypeSSSgvM",
+                "moduleName": "UGBPaymentSwiftSDK",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "orderID",
             "printedName": "orderID",
             "children": [
@@ -25101,7 +25337,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(status:description:rrn:errorCode:orderID:amount:currency:termID:timestamp:transactionReference:)",
+            "printedName": "init(status:description:rrn:errorCode:errorType:orderID:amount:currency:termID:timestamp:transactionReference:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -25249,11 +25485,26 @@
                 ],
                 "hasDefaultArg": true,
                 "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:18UGBPaymentSwiftSDK10ResultDataC6status11description3rrn9errorCode7orderID6amount8currency04termL09timestamp20transactionReferenceACSS_SSSgA8Ntcfc",
-            "mangledName": "$s18UGBPaymentSwiftSDK10ResultDataC6status11description3rrn9errorCode7orderID6amount8currency04termL09timestamp20transactionReferenceACSS_SSSgA8Ntcfc",
+            "usr": "s:18UGBPaymentSwiftSDK10ResultDataC6status11description3rrn9errorCode0I4Type7orderID6amount8currency04termM09timestamp20transactionReferenceACSS_SSSgA9Otcfc",
+            "mangledName": "$s18UGBPaymentSwiftSDK10ResultDataC6status11description3rrn9errorCode0I4Type7orderID6amount8currency04termM09timestamp20transactionReferenceACSS_SSSgA9Otcfc",
             "moduleName": "UGBPaymentSwiftSDK",
             "init_kind": "Designated"
           }
@@ -46914,6 +47165,38 @@
           },
           {
             "kind": "Function",
+            "name": "viewDidDisappear",
+            "printedName": "viewDidDisappear(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@UGBPaymentSwiftSDK@objc(cs)CrossboardViewController(im)viewDidDisappear:",
+            "mangledName": "$s18UGBPaymentSwiftSDK24CrossboardViewControllerC16viewDidDisappearyySbF",
+            "moduleName": "UGBPaymentSwiftSDK",
+            "overriding": true,
+            "objc_name": "viewDidDisappear:",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "viewDidLoad",
             "printedName": "viewDidLoad()",
             "children": [
@@ -61469,16 +61752,23 @@
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/LongPollingManager\/NetworManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 103,
-      "length": 2,
-      "value": "30"
+      "offset": 95,
+      "length": 1,
+      "value": "5"
     },
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/LongPollingManager\/NetworManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 153,
-      "length": 3,
-      "value": "120"
+      "offset": 99,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/LongPollingManager\/NetworManager.swift",
+      "kind": "IntegerLiteral",
+      "offset": 148,
+      "length": 2,
+      "value": "30"
     },
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/DataTypes\/PaymentData\/ApplePayConfig.swift",
@@ -61532,7 +61822,7 @@
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/MyViewController\/MyViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 9009,
+      "offset": 9209,
       "length": 4,
       "value": "true"
     },
@@ -61580,57 +61870,29 @@
     },
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/LongPollingManager\/LongPollingManager.swift",
-      "kind": "IntegerLiteral",
-      "offset": 575,
-      "length": 1,
-      "value": "5"
-    },
-    {
-      "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/LongPollingManager\/LongPollingManager.swift",
-      "kind": "IntegerLiteral",
-      "offset": 579,
-      "length": 2,
-      "value": "60"
-    },
-    {
-      "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/LongPollingManager\/LongPollingManager.swift",
-      "kind": "IntegerLiteral",
-      "offset": 641,
-      "length": 3,
-      "value": "120"
-    },
-    {
-      "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/LongPollingManager\/LongPollingManager.swift",
-      "kind": "IntegerLiteral",
-      "offset": 707,
-      "length": 3,
-      "value": "120"
-    },
-    {
-      "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/LongPollingManager\/LongPollingManager.swift",
-      "kind": "IntegerLiteral",
-      "offset": 772,
-      "length": 3,
-      "value": "120"
-    },
-    {
-      "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/LongPollingManager\/LongPollingManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 1896,
+      "offset": 1637,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/LongPollingManager\/LongPollingManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 1933,
+      "offset": 1674,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/LongPollingManager\/LongPollingManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 1973,
+      "offset": 1714,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/LongPollingManager\/LongPollingManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1754,
       "length": 5,
       "value": "false"
     },
@@ -61910,56 +62172,63 @@
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/DataTypes\/TextSettings.swift",
       "kind": "StringLiteral",
-      "offset": 2107,
+      "offset": 2072,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/DataTypes\/TextSettings.swift",
       "kind": "StringLiteral",
-      "offset": 2156,
+      "offset": 2168,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/DataTypes\/TextSettings.swift",
       "kind": "StringLiteral",
-      "offset": 2202,
+      "offset": 2217,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/DataTypes\/TextSettings.swift",
       "kind": "StringLiteral",
-      "offset": 2256,
+      "offset": 2263,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/DataTypes\/TextSettings.swift",
       "kind": "StringLiteral",
-      "offset": 2348,
+      "offset": 2317,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/DataTypes\/TextSettings.swift",
       "kind": "StringLiteral",
-      "offset": 2395,
+      "offset": 2409,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/DataTypes\/TextSettings.swift",
       "kind": "StringLiteral",
-      "offset": 2439,
+      "offset": 2456,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/DataTypes\/TextSettings.swift",
       "kind": "StringLiteral",
-      "offset": 2490,
+      "offset": 2500,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/DataTypes\/TextSettings.swift",
+      "kind": "StringLiteral",
+      "offset": 2551,
       "length": 2,
       "value": "\"\""
     },
@@ -62610,7 +62879,7 @@
     {
       "filePath": "\/Users\/bogdanpotorochin\/work\/swift\/libs\/UGBPaymentSwiftSDK\/UGBPaymentSwiftSDK\/Sources\/CrossboardViewController\/CrossboardViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 10041,
+      "offset": 10324,
       "length": 4,
       "value": "true"
     },
