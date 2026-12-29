@@ -7,5 +7,4 @@ framework module UGBPaymentSwiftSDK {
 
 module UGBPaymentSwiftSDK.Swift {
   header "UGBPaymentSwiftSDK-Swift.h"
-  requires objc
 }

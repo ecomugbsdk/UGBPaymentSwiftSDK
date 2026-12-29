@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.2.4 effective-5.10 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)
-// swift-module-flags: -target arm64-apple-ios12.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -Onone -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name UGBPaymentSwiftSDK
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.4
+// swift-compiler-version: Apple Swift version 6.4.4 effective-5.10 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)
+// swift-module-flags: -target arm64-apple-ios15.0 -enable-objc-interop -enable-library-evolution -language-mode 5 -Onone -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name UGBPaymentSwiftSDK
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.4
 import DeveloperToolsSupport
 import Foundation
 import PassKit
@@ -9,34 +9,30 @@ import Swift
 import SwiftUI
 @_exported import UGBPaymentSwiftSDK
 import UIKit
-import WebKit
+@preconcurrency import WebKit
 import _Concurrency
 import _PassKit_SwiftUI
 import _StringProcessing
 import _SwiftConcurrencyShims
-public enum PaymentAction : Swift.String {
+public enum PaymentAction : Swift::String {
   case purchase
   case purchase_apay
-  #if compiler(>=5.3) && $NonescapableTypes
-  public init?(rawValue: Swift.String)
-  #endif
-  public typealias RawValue = Swift.String
-  public var rawValue: Swift.String {
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
     get
   }
 }
 public class PaymentData {
-  public var merchantConfig: UGBPaymentSwiftSDK.MerchantConfig
-  public var amountConfig: UGBPaymentSwiftSDK.AmountConfig
-  public var transactionConfig: UGBPaymentSwiftSDK.TransactionConfig
-  public var applePayConfig: UGBPaymentSwiftSDK.ApplePayConfig?
-  public var details: UGBPaymentSwiftSDK.PaymentDetails?
-  #if compiler(>=5.3) && $NonescapableTypes
-  public init(merchantConfig: UGBPaymentSwiftSDK.MerchantConfig, amountConfig: UGBPaymentSwiftSDK.AmountConfig, transactionConfig: UGBPaymentSwiftSDK.TransactionConfig, applePayConfig: UGBPaymentSwiftSDK.ApplePayConfig?, details: UGBPaymentSwiftSDK.PaymentDetails? = nil)
-  #endif
+  public var merchantConfig: UGBPaymentSwiftSDK::MerchantConfig
+  public var amountConfig: UGBPaymentSwiftSDK::AmountConfig
+  public var transactionConfig: UGBPaymentSwiftSDK::TransactionConfig
+  public var applePayConfig: UGBPaymentSwiftSDK::ApplePayConfig?
+  public var details: UGBPaymentSwiftSDK::PaymentDetails?
+  public init(merchantConfig: UGBPaymentSwiftSDK::MerchantConfig, amountConfig: UGBPaymentSwiftSDK::AmountConfig, transactionConfig: UGBPaymentSwiftSDK::TransactionConfig, applePayConfig: UGBPaymentSwiftSDK::ApplePayConfig?, details: UGBPaymentSwiftSDK::PaymentDetails? = nil)
   @objc deinit
 }
-extension UGBPaymentSwiftSDK.ColorSettings {
+extension UGBPaymentSwiftSDK::ColorSettings {
   public func setDefaultColors()
 }
 @_hasMissingDesignatedInitializers public class NetworkManager {
@@ -45,233 +41,212 @@ extension UGBPaymentSwiftSDK.ColorSettings {
 public enum Environment {
   case development
   case production
-  public static func == (a: UGBPaymentSwiftSDK.Environment, b: UGBPaymentSwiftSDK.Environment) -> Swift.Bool
-  public func hash(into hasher: inout Swift.Hasher)
-  public var hashValue: Swift.Int {
+  public static func == (a: UGBPaymentSwiftSDK::Environment, b: UGBPaymentSwiftSDK::Environment) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
     get
   }
 }
 public class UGBPaymentSDK {
-  public var mainController: UIKit.UIViewController
+  public var mainController: UIKit::UIViewController
   public init()
-  public func setColorSettings(customColors: UGBPaymentSwiftSDK.ColorSettings)
-  public func setTextSettings(customTexts: UGBPaymentSwiftSDK.TextSettings)
-  public var paymentCompletion: ((UGBPaymentSwiftSDK.ResultData) -> Swift.Void)?
-  public func paymentInit(from parentViewController: UIKit.UIViewController, paymentDataString: Swift.String, apiKey: Swift.String)
-  public func paymentCrossboardInit(from parentViewController: UIKit.UIViewController, paymentDataString: Swift.String, apiKey: Swift.String)
+  public func setColorSettings(customColors: UGBPaymentSwiftSDK::ColorSettings)
+  public func setTextSettings(customTexts: UGBPaymentSwiftSDK::TextSettings)
+  public var paymentCompletion: ((UGBPaymentSwiftSDK::ResultData) -> Swift::Void)?
+  public func paymentInit(from parentViewController: UIKit::UIViewController, paymentDataString: Swift::String, apiKey: Swift::String)
+  public func paymentCrossboardInit(from parentViewController: UIKit::UIViewController, paymentDataString: Swift::String, apiKey: Swift::String)
   @objc deinit
 }
 public class ApplePayConfig {
-  public var merchantId: Swift.String?
-  public var countryCode: Swift.String?
-  #if compiler(>=5.3) && $NonescapableTypes
-  public init(merchantId: Swift.String? = "", countryCode: Swift.String? = "")
-  #endif
+  public var merchantId: Swift::String?
+  public var countryCode: Swift::String?
+  public init(merchantId: Swift::String? = "", countryCode: Swift::String? = "")
   @objc deinit
 }
 public class TransactionConfig {
-  public var orderID: Swift.String?
-  public var action: UGBPaymentSwiftSDK.PaymentAction?
-  #if compiler(>=5.3) && $NonescapableTypes
-  public init(orderID: Swift.String? = "", action: UGBPaymentSwiftSDK.PaymentAction? = .purchase)
-  #endif
+  public var orderID: Swift::String?
+  public var action: UGBPaymentSwiftSDK::PaymentAction?
+  public init(orderID: Swift::String? = "", action: UGBPaymentSwiftSDK::PaymentAction? = .purchase)
   @objc deinit
 }
-extension UIKit.UIColor {
-  public static func colorFromHex(_ hex: Swift.String) -> UIKit.UIColor
+extension UIKit::UIColor {
+  public static func colorFromHex(_ hex: Swift::String) -> UIKit::UIColor
 }
 public class PaymentDetails {
-  final public let date: Swift.String?
-  final public let bankName: Swift.String?
-  final public let terminal: Swift.String?
-  final public let orderId: Swift.String?
-  final public let fullName: Swift.String?
-  final public let recipients: [UGBPaymentSwiftSDK.PaymentDetailsRecipient]
-  #if compiler(>=5.3) && $NonescapableTypes
+  final public let date: Swift::String?
+  final public let bankName: Swift::String?
+  final public let terminal: Swift::String?
+  final public let orderId: Swift::String?
+  final public let fullName: Swift::String?
+  final public let rnokpp: Swift::String?
+  final public let recipients: [UGBPaymentSwiftSDK::PaymentDetailsRecipient]
   public init?(json: Any?)
-  #endif
-  public var hasContent: Swift.Bool {
+  public var hasContent: Swift::Bool {
     get
   }
   @objc deinit
 }
 @_hasMissingDesignatedInitializers public class PaymentDetailsRecipient {
-  final public let amount: Swift.String?
-  final public let receiver: Swift.String?
-  final public let edrpou: Swift.String?
-  final public let iban: Swift.String?
-  final public let payText: Swift.String?
-  final public let mcc: Swift.String?
+  final public let amount: Swift::String?
+  final public let receiver: Swift::String?
+  final public let edrpou: Swift::String?
+  final public let iban: Swift::String?
+  final public let payText: Swift::String?
+  final public let mcc: Swift::String?
   @objc deinit
 }
 @_hasMissingDesignatedInitializers public class LongPollingManager {
-  public var paymentCompletion: ((UGBPaymentSwiftSDK.ResultData) -> Swift.Void)?
-  public func setApiKey(apiKey: Swift.String)
-  public func setWorkState(work: Swift.String)
-  public func setNavController(navController: UIKit.UINavigationController)
-  #if compiler(>=5.3) && $NonescapableTypes
-  public func setCardData(cardNumber: Swift.String, cardExpiryMonth: Swift.String, cardExpiryYear: Swift.String, cardCVV: Swift.String, receiverCardNumber: Swift.String? = nil)
-  #endif
-  public func setStep(step: Swift.String)
-  #if compiler(>=5.3) && $NonescapableTypes
-  public func backPost(withCompletion: @escaping ((any Swift.Error)?) -> Swift.Void)
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
-  public func messagePollingValidate(withCompletion completion: @escaping ((any Swift.Error)?) -> Swift.Void)
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
-  public func messagePollingValidateApay(withCompletion completion: @escaping ((any Swift.Error)?) -> Swift.Void, token: Swift.String, receiverCardNumber: Swift.String? = nil)
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
-  public func initPolling(withCompletion completion: @escaping (Foundation.Data?, Foundation.URLResponse?, (any Swift.Error)?, [Swift.String : Any]?) -> Swift.Void)
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
-  public func startPolling(withCompletion completion: @escaping (Foundation.Data?, Foundation.URLResponse?, (any Swift.Error)?) -> Swift.Void)
-  #endif
+  public var paymentCompletion: ((UGBPaymentSwiftSDK::ResultData) -> Swift::Void)?
+  public func setApiKey(apiKey: Swift::String)
+  public func setWorkState(work: Swift::String)
+  public func setNavController(navController: UIKit::UINavigationController)
+  public func setCardData(cardNumber: Swift::String, cardExpiryMonth: Swift::String, cardExpiryYear: Swift::String, cardCVV: Swift::String, receiverCardNumber: Swift::String? = nil)
+  public func setStep(step: Swift::String)
+  public func backPost(withCompletion: @escaping ((any Swift::Error)?) -> Swift::Void)
+  public func messagePollingValidate(withCompletion completion: @escaping ((any Swift::Error)?) -> Swift::Void)
+  public func messagePollingValidateApay(withCompletion completion: @escaping ((any Swift::Error)?) -> Swift::Void, token: Swift::String, receiverCardNumber: Swift::String? = nil)
+  public func initPolling(withCompletion completion: @escaping (Foundation::Data?, Foundation::URLResponse?, (any Swift::Error)?, [Swift::String : Any]?) -> Swift::Void)
+  public func startPolling(withCompletion completion: @escaping (Foundation::Data?, Foundation::URLResponse?, (any Swift::Error)?) -> Swift::Void)
   @objc deinit
 }
 public class AmountConfig {
-  public var amount: Swift.String?
-  public var currency: Swift.String?
-  public var commission: Swift.String?
-  public var commissionPercent: Swift.String?
-  #if compiler(>=5.3) && $NonescapableTypes
-  public init(amount: Swift.String? = "", currency: Swift.String? = "", commission: Swift.String? = "", commissionPercent: Swift.String? = "")
-  #endif
+  public var amount: Swift::String?
+  public var currency: Swift::String?
+  public var commission: Swift::String?
+  public var commissionPercent: Swift::String?
+  public init(amount: Swift::String? = "", currency: Swift::String? = "", commission: Swift::String? = "", commissionPercent: Swift::String? = "")
   @objc deinit
 }
 public class ColorSettings {
-  public static let shared: UGBPaymentSwiftSDK.ColorSettings
-  public var buttonPayEnabledColor: UIKit.UIColor?
-  public var buttonPayDisabledColor: UIKit.UIColor?
-  public var buttonPayTextColor: UIKit.UIColor?
-  public var buttonPayEnabledTextColor: UIKit.UIColor?
-  public var buttonPayDisabledTextColor: UIKit.UIColor?
-  public var infoTextBackgroundColor: UIKit.UIColor?
-  public var infoTextColor: UIKit.UIColor?
-  public var grayDarkTextColor: UIKit.UIColor?
-  public var grayTextColor: UIKit.UIColor?
-  public var grayLightTextColor: UIKit.UIColor?
-  public var summaryBackgroundColor: UIKit.UIColor?
-  public var summaryTextColor: UIKit.UIColor?
-  public var summarySeparatorColor: UIKit.UIColor?
-  public var summaryNoteTextColor: UIKit.UIColor?
-  public var requisitesButtonTextColor: UIKit.UIColor?
-  public var requisitesButtonBorderColor: UIKit.UIColor?
-  public var requisitesBackgroundColor: UIKit.UIColor?
-  public var requisitesTitleTextColor: UIKit.UIColor?
-  public var requisitesContentTextColor: UIKit.UIColor?
-  public var requisitesSeparatorColor: UIKit.UIColor?
-  public var separatorTextColor: UIKit.UIColor?
-  public var selectedMethodLabelTextColor: UIKit.UIColor?
-  public var selectedMethodBgColor: UIKit.UIColor?
-  public var textFieldColor: UIKit.UIColor?
-  public var textFieldPlaceholderColor: UIKit.UIColor?
-  public var textFieldActiveBorderColor: UIKit.UIColor?
-  public var textFieldInactiveBorderColor: UIKit.UIColor?
-  public var textFieldLabelTextColor: UIKit.UIColor?
-  public var textFieldLabelErrorColor: UIKit.UIColor?
-  public var alertGradientColors: [CoreGraphics.CGColor]?
-  public var alertBackgroundColor: UIKit.UIColor?
-  public var alertEmojiLabelColor: UIKit.UIColor?
-  public var alertTextLabelColor: UIKit.UIColor?
-  public var navigationButtonColor: UIKit.UIColor?
-  public var viewBackgroundColor: UIKit.UIColor?
-  public var loaderDimmingBackgroundColor: UIKit.UIColor?
-  public var loaderStrokeColor: UIKit.UIColor?
-  public var modalViewSuccessBackgroundColor: UIKit.UIColor?
-  public var modalViewErrorBackgroundColor: UIKit.UIColor?
-  public var errorResultViewBackgroundColor: UIKit.UIColor?
-  public var errorResultDefaultBackgroundColor: UIKit.UIColor?
-  public var errorResultShadowColor: UIKit.UIColor?
-  public var errorResultLabelColor: UIKit.UIColor?
-  public var errorResultButtonBorderColor: UIKit.UIColor?
-  public var errorResultButtonBackgrundColor: UIKit.UIColor?
-  public var errorResultButtonTitleColor: UIKit.UIColor?
-  public var successResultViewBackgroundColor: UIKit.UIColor?
-  public var successResultDefaultBackgroundColor: UIKit.UIColor?
-  public var successResultShadowColor: UIKit.UIColor?
-  public var successResultLabelColor: UIKit.UIColor?
-  public var successResultButtonBorderColor: UIKit.UIColor?
-  public var successResultButtonBackgroundColor: UIKit.UIColor?
-  public var successResultButtonTitleColor: UIKit.UIColor?
-  public var bottomPanelWithLogosColor: UIKit.UIColor?
+  public static let shared: UGBPaymentSwiftSDK::ColorSettings
+  public var buttonPayEnabledColor: UIKit::UIColor?
+  public var buttonPayDisabledColor: UIKit::UIColor?
+  public var buttonPayTextColor: UIKit::UIColor?
+  public var buttonPayEnabledTextColor: UIKit::UIColor?
+  public var buttonPayDisabledTextColor: UIKit::UIColor?
+  public var infoTextBackgroundColor: UIKit::UIColor?
+  public var infoTextColor: UIKit::UIColor?
+  public var grayDarkTextColor: UIKit::UIColor?
+  public var grayTextColor: UIKit::UIColor?
+  public var grayLightTextColor: UIKit::UIColor?
+  public var summaryBackgroundColor: UIKit::UIColor?
+  public var summaryTextColor: UIKit::UIColor?
+  public var summarySeparatorColor: UIKit::UIColor?
+  public var summaryNoteTextColor: UIKit::UIColor?
+  public var requisitesButtonTextColor: UIKit::UIColor?
+  public var requisitesButtonBorderColor: UIKit::UIColor?
+  public var requisitesBackgroundColor: UIKit::UIColor?
+  public var requisitesTitleTextColor: UIKit::UIColor?
+  public var requisitesContentTextColor: UIKit::UIColor?
+  public var requisitesSeparatorColor: UIKit::UIColor?
+  public var separatorTextColor: UIKit::UIColor?
+  public var selectedMethodLabelTextColor: UIKit::UIColor?
+  public var selectedMethodBgColor: UIKit::UIColor?
+  public var textFieldColor: UIKit::UIColor?
+  public var textFieldPlaceholderColor: UIKit::UIColor?
+  public var textFieldActiveBorderColor: UIKit::UIColor?
+  public var textFieldInactiveBorderColor: UIKit::UIColor?
+  public var textFieldLabelTextColor: UIKit::UIColor?
+  public var textFieldLabelErrorColor: UIKit::UIColor?
+  public var alertGradientColors: [CoreGraphics::CGColor]?
+  public var alertBackgroundColor: UIKit::UIColor?
+  public var alertEmojiLabelColor: UIKit::UIColor?
+  public var alertTextLabelColor: UIKit::UIColor?
+  public var navigationButtonColor: UIKit::UIColor?
+  public var viewBackgroundColor: UIKit::UIColor?
+  public var loaderDimmingBackgroundColor: UIKit::UIColor?
+  public var loaderStrokeColor: UIKit::UIColor?
+  public var modalViewSuccessBackgroundColor: UIKit::UIColor?
+  public var modalViewErrorBackgroundColor: UIKit::UIColor?
+  public var errorResultViewBackgroundColor: UIKit::UIColor?
+  public var errorResultDefaultBackgroundColor: UIKit::UIColor?
+  public var errorResultShadowColor: UIKit::UIColor?
+  public var errorResultLabelColor: UIKit::UIColor?
+  public var errorResultButtonBorderColor: UIKit::UIColor?
+  public var errorResultButtonBackgrundColor: UIKit::UIColor?
+  public var errorResultButtonTitleColor: UIKit::UIColor?
+  public var successResultViewBackgroundColor: UIKit::UIColor?
+  public var successResultDefaultBackgroundColor: UIKit::UIColor?
+  public var successResultShadowColor: UIKit::UIColor?
+  public var successResultLabelColor: UIKit::UIColor?
+  public var successResultButtonBorderColor: UIKit::UIColor?
+  public var successResultButtonBackgroundColor: UIKit::UIColor?
+  public var successResultButtonTitleColor: UIKit::UIColor?
+  public var bottomPanelWithLogosColor: UIKit::UIColor?
   public init()
   @objc deinit
 }
 public class MerchantConfig {
-  public var apiKey: Swift.String?
-  public var merchantName: Swift.String?
-  public var sessionToken: Swift.String?
-  #if compiler(>=5.3) && $NonescapableTypes
-  public init(apiKey: Swift.String? = "", merchantName: Swift.String? = "", sessionToken: Swift.String? = "empty")
-  #endif
+  public var apiKey: Swift::String?
+  public var merchantName: Swift::String?
+  public var sessionToken: Swift::String?
+  public init(apiKey: Swift::String? = "", merchantName: Swift::String? = "", sessionToken: Swift::String? = "empty")
   @objc deinit
 }
 public class TextSettings {
-  public static let shared: UGBPaymentSwiftSDK.TextSettings
-  public var buttonPayEnabledTextString: Swift.String
-  public var buttonPayDisabledTextString: Swift.String
-  public var infoTextString: Swift.String
-  public var infoTextLinkString: Swift.String
-  public var infoTextLinkURLString: Swift.String
-  public var separatorTextString: Swift.String
-  public var sumLabelTextString: Swift.String
-  public var commissionLabelTextString: Swift.String
-  public var commissionCrossboardLabelTextString: Swift.String
-  public var totalLabelTextString: Swift.String
-  public var summaryNoteTextString: Swift.String
-  public var receiverPlaceholderString: Swift.String
-  public var cardNumberPlaceholderString: Swift.String
-  public var expiryDatePlaceholderString: Swift.String
-  public var cvvPlaceholderString: Swift.String
-  public var receiverLabelString: Swift.String
-  public var cardNumberLabelString: Swift.String
-  public var expiryDateLabelString: Swift.String
-  public var cvvLabelString: Swift.String
-  public var toolbarDoneButtonString: Swift.String
-  public var emptyFieldErrorString: Swift.String
-  public var invalidReceiverErrorString: Swift.String
-  public var invalidCardNumberErrorString: Swift.String
-  public var invalidExpiryDateErrorString: Swift.String
-  public var invalidCvvErrorString: Swift.String
-  public var paymentMethodApplePayString: Swift.String
-  public var paymentMethodCardString: Swift.String
-  public var requisitesTextString: Swift.String
-  public var alertTextString: Swift.String
-  public var alertEmojiString: Swift.String
-  public var navigationButtonString: Swift.String
-  public var crossboardNavigationButtonString: Swift.String
-  public var successEmojiString: Swift.String
-  public var successMessageString: Swift.String
-  public var successHintString: Swift.String
-  public var continueButtonTitleString: Swift.String
-  public var errorEmojiString: Swift.String
-  public var errorMessageString: Swift.String
-  public var errorHintString: Swift.String
-  public var errorButtonTitleString: Swift.String
+  public static let shared: UGBPaymentSwiftSDK::TextSettings
+  public var buttonPayEnabledTextString: Swift::String
+  public var buttonPayDisabledTextString: Swift::String
+  public var infoTextString: Swift::String
+  public var infoTextLinkString: Swift::String
+  public var infoTextLinkURLString: Swift::String
+  public var separatorTextString: Swift::String
+  public var sumLabelTextString: Swift::String
+  public var commissionLabelTextString: Swift::String
+  public var commissionCrossboardLabelTextString: Swift::String
+  public var totalLabelTextString: Swift::String
+  public var summaryNoteTextString: Swift::String
+  public var receiverPlaceholderString: Swift::String
+  public var cardNumberPlaceholderString: Swift::String
+  public var expiryDatePlaceholderString: Swift::String
+  public var cvvPlaceholderString: Swift::String
+  public var receiverLabelString: Swift::String
+  public var cardNumberLabelString: Swift::String
+  public var expiryDateLabelString: Swift::String
+  public var cvvLabelString: Swift::String
+  public var toolbarDoneButtonString: Swift::String
+  public var emptyFieldErrorString: Swift::String
+  public var invalidReceiverErrorString: Swift::String
+  public var invalidCardNumberErrorString: Swift::String
+  public var invalidExpiryDateErrorString: Swift::String
+  public var invalidCvvErrorString: Swift::String
+  public var paymentMethodApplePayString: Swift::String
+  public var paymentMethodCardString: Swift::String
+  public var requisitesTextString: Swift::String
+  public var alertTextString: Swift::String
+  public var alertEmojiString: Swift::String
+  public var navigationButtonString: Swift::String
+  public var crossboardNavigationButtonString: Swift::String
+  public var successEmojiString: Swift::String
+  public var successMessageString: Swift::String
+  public var successHintString: Swift::String
+  public var continueButtonTitleString: Swift::String
+  public var errorEmojiString: Swift::String
+  public var errorMessageString: Swift::String
+  public var errorHintString: Swift::String
+  public var errorButtonTitleString: Swift::String
   public init()
   @objc deinit
 }
 @_hasMissingDesignatedInitializers public class ResultData {
-  public var status: Swift.String
-  public var description: Swift.String?
-  public var rrn: Swift.String?
-  public var errorCode: Swift.String?
-  public var errorType: Swift.String?
-  public var orderID: Swift.String?
-  public var amount: Swift.String?
-  public var currency: Swift.String?
-  public var termID: Swift.String?
-  public var timestamp: Swift.String?
-  public var transactionReference: Swift.String?
+  public var status: Swift::String
+  public var description: Swift::String?
+  public var rrn: Swift::String?
+  public var errorCode: Swift::String?
+  public var errorType: Swift::String?
+  public var orderID: Swift::String?
+  public var amount: Swift::String?
+  public var currency: Swift::String?
+  public var termID: Swift::String?
+  public var timestamp: Swift::String?
+  public var transactionReference: Swift::String?
   @objc deinit
 }
-extension UGBPaymentSwiftSDK.TextSettings {
+extension UGBPaymentSwiftSDK::TextSettings {
   public func setDefaultText()
 }
-extension UGBPaymentSwiftSDK.PaymentAction : Swift.Equatable {}
-extension UGBPaymentSwiftSDK.PaymentAction : Swift.Hashable {}
-extension UGBPaymentSwiftSDK.PaymentAction : Swift.RawRepresentable {}
-extension UGBPaymentSwiftSDK.Environment : Swift.Equatable {}
-extension UGBPaymentSwiftSDK.Environment : Swift.Hashable {}
+extension UGBPaymentSwiftSDK::PaymentAction : Swift::Equatable {}
+extension UGBPaymentSwiftSDK::PaymentAction : Swift::Hashable {}
+extension UGBPaymentSwiftSDK::PaymentAction : Swift::RawRepresentable {}
+extension UGBPaymentSwiftSDK::Environment : Swift::Equatable {}
+extension UGBPaymentSwiftSDK::Environment : Swift::Hashable {}
